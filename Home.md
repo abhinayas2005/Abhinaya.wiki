@@ -1,8 +1,8 @@
 Iam Abhinaya!
 Iam from Hubli.
 Currently Iam studying engineering in kletech university.
-Iam from Automation and Robotics department!
-Listening to music and reading novels is one of my favorite leisure pursuits!
+Iam from Automation and Robotics department.
+Listening to music and reading novels are my favorite leisure pursuits.
 
 **Adjectives to describe myself**
 1. Warm hearted
