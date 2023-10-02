@@ -1,6 +1,6 @@
 Iam Abhinaya!
 Iam from Hubli.
-Currently Iam studying engeneering in kletech university.
+Currently Iam studying engineering in kletech university.
 Iam from Automation and Robotics department!
 Listening to music and reading novels is one of my favorite leisure pursuits!
 
